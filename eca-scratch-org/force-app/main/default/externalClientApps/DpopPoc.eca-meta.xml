@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalClientApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>user@example.com</contactEmail>
+    <description>PoC: web server flow with PKCE, DPoP and refresh token rotation</description>
+    <distributionState>Local</distributionState>
+    <isProtected>false</isProtected>
+    <label>DPoP PoC</label>
+</ExternalClientApplication>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtlClntAppGlobalOauthSettings xmlns="http://soap.sforce.com/2006/04/metadata">
+    <callbackUrl>http://localhost:8080/callback</callbackUrl>
+    <externalClientApplication>DpopPoc</externalClientApplication>
+    <isConsumerSecretOptional>false</isConsumerSecretOptional>
+    <isDPopEnabled>true</isDPopEnabled>
+    <isPkceRequired>true</isPkceRequired>
+    <isRefreshTokenRotationEnabled>true</isRefreshTokenRotationEnabled>
+    <label>DPoP PoC Global OAuth</label>
+</ExtlClntAppGlobalOauthSettings>
